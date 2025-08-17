@@ -1,0 +1,342 @@
+/* General styles for all elements */
+ion-icon {
+    font-size: 2em;
+    transition: transform ease 0.3s;
+}
+
+div {
+    box-sizing: border-box;
+}
+
+body, html {
+    background-color: hsl(0, 0%, 20%);
+    padding: 0px;
+    margin: 0px;
+    font-family: "Rubik", "Gabarito";
+}
+
+/* Container for multiple anime cards */
+div#container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin: 20px;
+    overflow: hidden;
+}
+
+
+/* Anime card container styling */
+.animecard {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    position: relative;
+    background-color: hsl(34, 78%, 81%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Thumbnail section inside anime card */
+.animecard .staticinfo-thumbnail {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Anime card image styling */
+.animecard .staticinfo-thumbnail img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    margin: 0;
+    padding: 0;
+    display: block;
+}
+
+/* Sliding info that appears when hovering over anime card */
+.slidinginfo {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    visibility: 0;
+    background-color: hsl(244, 78%, 75%);
+    animation: fadeIn .5s ease-in-out;
+    opacity: 0;
+    padding-left: 10px;
+    font-size: 1.25em;
+}
+
+/* Info section for anime card */
+.slidinginfo-info {
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+}
+
+/* Header inside sliding info */
+.slidinginfo-header {
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Title in sliding info */
+.slidinginfo-info-title {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+/* Button to open more info inside sliding info */
+button.slidinginfo-open-button {
+    position: absolute;
+    font-family: "Rubik";
+    font-size: 1.25em;
+    border: none;
+    background-color: hsl(218, 61%, 56%);
+    bottom: 10px;
+    right: 10px;
+    border-radius: 5px;
+}
+
+/* Hover and active states for open button */
+button.slidinginfo-open-button:hover {
+    background-color: hsl(218, 61%, 46%);
+}
+
+button.slidinginfo-open-button:active {
+    background-color: hsl(218, 61%, 56%);
+}
+
+/* Hover effect for anime card to reveal sliding info */
+div.animecard:hover div.slidinginfo {
+    visibility: visible;
+    opacity: 1;
+    z-index: 1;
+    transition: opacity 1s;
+}
+
+/* Big info position adjustments for specific anime cards */
+div.animecard:nth-child(4n+3) div.biginfo,
+div.animecard:nth-child(4n+4) div.biginfo {
+    left: auto;
+    right: 100%;
+    transform: translateX(100%);
+}
+
+/* Big info container */
+div.biginfo {
+    position: absolute;
+    height: calc(100%);
+    background-color: #242424;
+    color: hsl(244, 78%, 75%);
+    top: 0;
+    width: calc(200% + 60px);
+    left: 100%;
+    transform: translateX(-100%);
+    transition: all ease 0.3s;
+    visibility: hidden;
+    opacity: 0;
+    z-index: -1;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main content area of big info */
+div.biginfo-maininfo {
+    padding-left: 10px;
+    padding-right: 10px;
+    height: calc(100% - 55px);
+    overflow: hidden;
+}
+
+/* Styling for the 'biginfo' section heading (h1) */
+div.biginfo-maininfo-header h1.biginfo-maininfo-header-title {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 2.75em;
+    text-decoration: underline;
+}
+
+/* Individual info item styling */
+div.biginfo-maininfo-generalinfo p.biginfo-maininfo-generalinfo-individualinfo {
+    flex: 100%;
+    display: flex;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-size: 0.8em;
+    position: relative;
+    text-align: center;
+}
+
+/* General info inside big info */
+div.biginfo-maininfo-generalinfo {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Title styling inside general info */
+span.biginfo-maininfo-generalinfo-title {
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+/* Info text inside individual info items */
+span.biginfo-maininfo-generalinfo-desc {
+    text-transform: capitalize;
+    display: flex;
+    justify-content: center;
+}
+
+/* Body of big info with description */
+div.biginfo-body {
+    text-align: justify;
+    margin-top: 10px;
+    font-size: 1em;
+}
+
+/* Buttons in big info section */
+div.biginfo-buttons {
+    position: absolute;
+    left: 0px;
+    width: 100%;
+    padding: 0px;
+    height: 50px;
+    bottom: 0px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* Button styling inside big info */
+div.biginfo-buttons button {
+    border: none;
+    font-size: 1.5em;
+    font-family: "Rubik";
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in 0.2s;
+    height: 100%;
+}
+
+/* Hover effect for big info buttons */
+div.biginfo-buttons button:not(.remove):hover {
+    transform: translateY(-5px);
+}
+
+/* Active state for big info buttons */
+div.biginfo-buttons button:not(.remove):active {
+    transform: translateY(0px);
+}
+
+/* Icon inside big info buttons */
+div.biginfo-buttons button ion-icon {
+    font-size: 1.5em;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Styling for buttons */
+button.watch {
+    background-color: #0fcfd5;
+}
+button.readmore {
+    background-color: #13a5b3;
+}
+button.addtolist {
+    background-color: #167aa7;
+}
+
+/* Hover effects for buttons */
+button.watch:hover {
+    background-color: hsl(182, 87%, 35%);
+}
+button.readmore:hover {
+    background-color: hsl(185, 81%, 29%);
+}
+button.addtolist:hover {
+    background-color: hsl(199, 77%, 27%);
+}
+
+/* Active state for buttons */
+button.watch:active {
+    background-color: #0fcfd5;
+}
+button.readmore:active {
+    background-color: #13a5b3;
+}
+button.addtolist:active {
+    background-color: #167aa7;
+}
+
+/* Close button inside big info */
+div.biginfo .biginfo-close-button {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    z-index: 1;
+}
+div.biginfo .biginfo-close-button:hover {
+    background-color: red;
+}
+div.biginfo .biginfo-close-button ion-icon {
+    transition: transform 0.3s ease;
+}
+div.biginfo .biginfo-close-button ion-icon:hover {
+    transform: scale(1.25);
+}
+div.biginfo .biginfo-close-button ion-icon:active {
+    transform: scale(0.75);
+}
+
+.divstatus {
+    position: relative;
+    display: none;
+    text-align: center;
+    justify-content: center;
+    background-color: #167aa7;
+}
+
+.pstatus
+{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    color: hsl(0, 0%, 10%);
+}
+
+.status-dropdown {
+    font-family: "Rubik","Gabarito";
+    display: none;
+    background-color: #167aa7;
+    font-size: 1em;
+}
+
+button.remove {
+    position: absolute;
+    right: 0px;
+    height: 100%;
+    width: auto;
+    aspect-ratio: 1/1;
+    background-color: red;
+}
+button.remove:hover {
+    transform: scale(1.15);
+}
+button.remove:active {
+    transform: scale(0.75);
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+}

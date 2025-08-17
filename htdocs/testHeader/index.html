@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/header/header.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/css/ionicons.min.css">
+    
+</head>
+<body>
+    <header>
+        
+    </header>
+    <script>
+        async function makeHeader()
+        {
+            let header= document.getElementsByTagName('header')
+            header=header[0]
+            const code=await fetch('/header/index.html',{mode:"no-cors"})
+            const actualCode=await code.text()
+            console.log((actualCode))
+            header.innerHTML=actualCode
+
+            let script = document.createElement('script');
+            script.src = "/header/header.js";
+            script.defer = true; // Ensures script executes after parsing
+            document.body.appendChild(script);
+        }
+        makeHeader()
+        
+    </script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+
+    <script nomodule src="https://cdn.jsdelivr.net/npm/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

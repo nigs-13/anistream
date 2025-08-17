@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        async function showData()
+        {
+            const data= await fetch('https://api.myanimelist.net/v2/anime/21',{
+                method:'GET',
+                headers:{
+                    'X-MAL-Client-ID': '3f0c27398c0bcd573d29eeec4eceb7b1'
+                }
+            })
+            console.log(data)
+            const newData= await data.json()
+            console.log(newData)
+        }
+
+        showData()
+    </script>
+</body>
+</html>

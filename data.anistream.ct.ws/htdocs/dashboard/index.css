@@ -1,0 +1,245 @@
+*{
+    font-family: "Rubik","Gabarito";
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #333333;
+}
+
+#body{
+    justify-content: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+
+}
+
+#mainbody
+{
+    width: 80%;   
+    height: 100vh;
+}
+
+#head 
+{
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background-color: #3d31e6;
+    overflow:hidden;
+    display: flex;
+    align-items: center;
+    border: none;
+}
+#head #pfp-div {
+    position: relative; /* Needed for positioning the button */
+    width: 150px; /* Adjust as needed */
+    height: 150px; /* Adjust as needed */
+    padding: 10px;
+}
+
+#head #change-pfp-div {
+    display: none; /* Initially hidden */
+    position: absolute; /* Positioning it relative to the pfp-div */
+    top: -30px; /* Place it 30px above the profile picture */
+    left: 50%; /* Center it horizontally */
+    transform: translateX(-50%); /* Align it exactly in the middle */
+    background-color: rgba(165, 42, 42, 0.7); /* Button background color */
+    color: white; /* Button text color */
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 50%; /* Make it circular */
+    z-index: 10; /* Ensure it's above the profile picture */
+}
+
+#pfp-div:hover #change-pfp-div {
+    display: block; /* Show the button when hovered */
+}
+
+
+#head #name
+{
+    width: 80%;
+    position: relative;
+    height: 100%;
+    padding-left: 20px;
+    color: white;
+}
+
+#head #pfp-div #pfp
+{
+    object-fit: cover;
+    height: 100%;
+    width: auto;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+}
+
+#head #name label
+{
+    font-size: 80px;
+    width: 500px;
+    text-overflow: ellipsis;
+}
+
+#head #name label#usernameLabel {
+    font-size: 80px;
+    width:80%;
+    display: inline-block;
+    text-overflow: ellipsis;
+    overflow: hidden; /* Ensure overflow is hidden */
+    white-space: nowrap; /* Prevent text from wrapping */
+}
+
+
+#head #name #usernameInput{
+    background: transparent;
+    color: white;
+    width: 100%;
+    font-size:60px;
+    padding: 10px 15px;
+    border: 2px solid rgba(255, 255, 255, 0.8); 
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2); 
+    transition: all 0.3s ease;
+    outline: none;
+    display: none;
+}
+
+#head #name #usernameInput :focus {
+    border-color: white; 
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.8); 
+}
+#head #name button
+{
+    height: 25px;
+    background-color: white;
+    border: none;
+    font-size: medium;
+    justify-self: end;
+    position: absolute;
+    bottom: 10px;
+    left: 100%;
+    background:transparent;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    background-color: #cdcaf6;
+    
+}
+
+#head #name button:hover
+{
+
+    background-color: hsl(0, 0%, 80%);
+    transform: scale(1.1);
+
+}
+#head #name button:active
+{
+
+    background-color: hsl(0, 0%, 100%);
+    transform: scale(0.9);
+}
+
+#infobody
+{
+    background-color: #93e3f1;
+    padding-bottom: 50px;
+    padding: 30px 20px 20px 20px;
+}
+
+h1#your-list
+{
+    width: 100%;
+    margin: 0px;
+    font-size: 60px;
+    margin-bottom: 20px;
+    color: hsl(0, 0%, 5%);
+    font-weight: bold;
+}
+
+table#list-table
+{
+    width: 100%;
+    border: 2px solid black;
+}
+
+tr.heading
+{
+    background-color: #6723ef;
+}
+
+th
+{
+    font-size: 25px;
+    padding: 10px 0px 10px 0px;
+}
+
+td
+{
+    font-size: 20px;
+    padding: 5px 0px 5px 0px;
+}
+
+td.sn
+{
+    position: relative;
+    text-align: center;
+}
+
+table tr:nth-child(odd):not(:first-child) td {
+    background-color: hsl(218, 88%, 71%);
+}
+
+table tr:nth-child(even):not(:first-child) td {
+    background-color:hsl(199, 85%, 63%);
+}
+
+table tr:nth-child(odd):not(:first-child):hover {
+    background-color: hsl(218, 88%, 81%);
+    transform: scale(1.05);
+}
+
+table tr:nth-child(even):not(:first-child):hover {
+    background-color:hsl(199, 85%, 73%);
+    transform: scale(1.05);
+}
+
+#invalid-name
+{
+    position: absolute;
+    font-size: 30px;
+    background-color: red;
+    color: white;
+    width:300px;
+    height: 70px;
+    box-sizing: border-box;
+    justify-content: end;
+    padding-left: 20px;
+    align-content: center;
+    border-radius: 10px;
+    top: 20px;
+    right: 0px;
+    display: none;
+}
+
+#valid-name
+{
+    position: absolute;
+    font-size: 30px;
+    background-color: rgb(92, 205, 92);
+    color: white;
+    width:500px;
+    height: 70px;
+    box-sizing: border-box;
+    justify-content: end;
+    padding-left: 20px;
+    align-content: center;
+    border-radius: 10px;
+    top: 20px;
+    right: 0px;
+    display: none;
+}
+

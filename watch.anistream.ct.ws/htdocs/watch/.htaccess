@@ -1,0 +1,9 @@
+RewriteEngine On
+# Set the base directory for URL rewriting
+RewriteBase /watch/
+
+# If request is NOT a real file or directory, rewrite to index.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([0-9]+)$ /watch/index.html?id=$1 [L,QSA]
+

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login Page</title>
+    <link rel="stylesheet" href="page.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="web icon" href="/images/icon.svg" alt="Logo">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div id="mainbody">
+        <div class="alert true" id="accCreated">Account Created Succesfully&nbsp;&nbsp;<ion-icon name="checkmark-done-outline"></ion-icon></div>
+        <div class="alert false" id="accFailed">Failed to Create Account&nbsp;&nbsp;<ion-icon name="alert-circle-outline"></ion-icon></div>
+        <div class="alert true" id="loginTrue">Logged in Succesfully&nbsp;&nbsp;<ion-icon name="checkmark-done-outline"></ion-icon></div>
+        <div class="alert false" id="loginFalse">Invalid Credentials&nbsp;&nbsp;<ion-icon name="alert-circle-outline"></ion-icon></div>
+        <div class="alert false" id="noRecord">No Record found for the given user&nbsp;&nbsp;<ion-icon name="alert-circle-outline"></ion-icon></div>
+        <div class="alert false" id="errorlog">Error Logging in&nbsp;&nbsp;<ion-icon name="alert-circle-outline"></ion-icon></div>
+        <div id="mainbox">
+            <div id="header">
+                <h2>Login Page</h2>
+            </div>
+            <div id="idk">
+                <div id="toggle">
+                    <div id="togglebg"></div>
+                    <div id="box"></div>
+                    <div id="logbox">
+                        <span>Sign In&nbsp
+                            <ion-icon name="log-in-outline"></ion-icon>
+                        </span>
+                    </div>
+                    <div id="sgnbox">
+                        <span>Sign Up&nbsp
+                            <ion-icon name="person-add-outline"></ion-icon>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="mainform">
+                <!-- Login Form -->
+                <div id="lgnform">
+                    <form id="loginform" action="#" method="post">
+                        <div class="inputbox">
+                            <ion-icon name="mail-outline"></ion-icon>
+                            <input type="text" class="forminput" id="loginemail" name="email" placeholder=" " required>
+                            <label for="email">Email/Username</label>
+                            <small class="notice" id="loginNameNotice"></small>
+                        </div>
+                        <div class="inputbox">
+                            <ion-icon name="key-outline"></ion-icon>
+                            <input type="password" class="forminput" id="loginpwd" name="password" placeholder=" " required>
+                            <label for="password">Password</label>
+                            <small class="notice" id="loginPWNotice"></small>
+                        </div>
+                        <div id="footer">
+                            <input type="submit" class="subbtn" id="lgnsubbtn" value="Submit">
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Sign In Form -->
+                <div id="sgnform">
+                    <form id="signinform" action="#" method="post">
+                        <div class="inputbox">
+                            <ion-icon name="person-outline"></ion-icon>
+                            <input type="text" class="forminput" id="signinname" name="name" placeholder=" " required>
+                            <label for="name">Name</label>
+                            <small class="notice" id="signinNameNotice"></small>
+                        </div>
+                        <div class="inputbox">
+                            <ion-icon name="mail-outline"></ion-icon>
+                            <input type="email" class="forminput" id="signinemail" name="email" placeholder=" " required>
+                            <label for="email">Email</label>
+                            <small class="notice" id="signinMailNotice"></small>
+                        </div>
+                        <div class="inputbox">
+                            <ion-icon name="eye-outline" id="eye1"></ion-icon>
+                            <input type="password" class="forminput" id="signinpwd" name="pw" placeholder=" " required>
+                            <label for="pw">Password</label>
+                            <small class="notice" id="signinPWNotice"></small>
+                        </div>
+                        <div class="inputbox">
+                            <ion-icon name="eye-outline" id="eye2"></ion-icon>
+                            <input type="password" class="forminput" id="signincpwd" name="cpw" placeholder=" " required>
+                            <label for="cpw">Confirm Password</label>
+                            <small class="notice" id="signinCPWNotice"></small>
+                        </div>
+                        <div id="footer">
+                            <input type="submit" class="subbtn" id="sgnsubbtn" value="Submit">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

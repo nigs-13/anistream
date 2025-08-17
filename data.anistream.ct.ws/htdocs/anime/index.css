@@ -1,0 +1,363 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Gabarito";
+  height: 100%;
+  overflow-y: auto;
+}
+
+div#mainbody {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+}
+
+div#header {
+  width: 100%;
+  padding: 10px;
+  background-color: blueviolet;
+  font-size: 50px;
+  color: white;
+  text-align: center;
+}
+
+div#body {
+  display: grid;
+  grid-template-columns: 1fr 3fr 1fr;
+  gap: 10px;
+  padding: 10px;
+  background-color: #333333;
+}
+
+div#left,
+div#mid,
+div#right {
+  overflow: hidden;
+  background-color: hsl(0, 0%, 50%);
+  padding: 10px;
+}
+div#body1 {
+  background-color: #242424;
+}
+
+div#right {
+  height: max-content;
+}
+
+div#body1 div#thumbnail img {
+  width: 100%;
+  height: auto;
+}
+
+div#body1 button {
+  width: 100%;
+  height: 50px;
+}
+
+div#body1 select {
+  width: 100%;
+  height: 50px;
+}
+
+div.divstatus {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  background-color: aquamarine;
+  padding: 0 10px;
+  position: relative;
+}
+
+div.divstatus p {
+  margin: 0;
+  flex-grow: 1;
+}
+
+#body1 .divstatus button {
+  height: 100%;
+  width: auto;
+  aspect-ratio: 1/1;
+  background-color: red;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  position: absolute;
+  top: 0px;
+  right: 0px;
+}
+
+h1.heading {
+  margin: 0px;
+  padding: 10px 0px 10px 10px;
+  background-color: #3955c6;
+  color: white;
+}
+
+div.body2-info {
+  background-color: hsl(0, 0%, 20%);
+  color: white;
+  padding-bottom: 10px;
+}
+
+ul.detailed-info {
+  list-style-type: none;
+  padding: 10px;
+  margin: 0px 0px 0px 10px;
+}
+
+span.detailed-info-list-title {
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+p.body2-info-main {
+  text-align: justify;
+  padding: 10px;
+}
+
+.body3-recommendation-card {
+  display: flex;
+  height: 100px;
+  width: 100%;
+  justify-content: start;
+  align-items: center;
+  background-color: hsl(0, 0%, 10%);
+  padding: 2px;
+  margin-bottom: 10px;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: white;
+  overflow: hidden;
+}
+
+.body3-recommendation-card img {
+  height: 100%;
+  width: auto;
+}
+
+ul.body3-recommendation-card-info {
+  font-size: 17px;
+  list-style-type: none;
+  padding-left: 10px;
+}
+
+ul.body3-recommendation-card-info li.title {
+  cursor: pointer;
+}
+
+.relatedAnimeCards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  position: relative;
+  max-width: 94rem;
+  background-color: #333333;
+}
+
+.animecard {
+  aspect-ratio: 3 / 4;
+  position: relative;
+  background-color: hsl(34, 78%, 81%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.animecard .staticinfo-thumbnail {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.animecard .staticinfo-thumbnail img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+
+.slidinginfo {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  visibility: 0;
+  background-color: hsla(0, 0%, 0%, 0.6);
+  animation: fadeIn 0.5s ease-in-out;
+  opacity: 0;
+  padding-left: 10px;
+  color: white;
+}
+
+.slidinginfo-info {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.slidinginfo-header {
+  font-size: 50px;
+  font-weight: bold;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+div.swiper-slide-active:hover div.slidinginfo {
+  visibility: visible;
+  opacity: 1;
+  z-index: 1;
+  transition: opacity 1s;
+}
+
+.swiper {
+  height: max-content;
+  padding: 20px;
+}
+
+.swiper-slide {
+  background-color: aquamarine;
+  height: 300px !important;
+  width: auto !important;
+  aspect-ratio: 3/4 !important;
+  align-self: center !important;
+}
+
+.swiper-slide-active {
+  height: 400px !important;
+  width: auto !important;
+  aspect-ratio: 3/4 !important;
+}
+
+.swiper-slide:not(.swiper-slide-active) {
+  opacity: 0.5;
+}
+
+.swiper {
+  height: max-content;
+  padding: 20px;
+  position: relative; /* Ensures absolute children stay within the swiper container */
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.swiper-button-next {
+  right: 10px;
+}
+
+.swiper-button-prev {
+  left: 10px;
+}
+
+.swiper-pagination {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  pointer-events: none;
+}
+
+.divstatus {
+  display: none;
+  text-align: center;
+  justify-content: center;
+  background-color: #167aa7; /* Initial background color */
+}
+
+#body1 button {
+  font-size: 1.5em;
+  font-family: "Rubik";
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all ease-in 0.2s;
+  height: 100%;
+  border: none;
+  outline: none;
+  font-family: "Gabarito";
+}
+
+#body1 button ion-icon {
+  font-size: 1.5em;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+button.watch {
+  margin: 10px 0px 10px 0px;
+  background-color: #0fcfd5; /* Initial background color */
+}
+
+button.watch:hover {
+  background-color: hsl(182, 87%, 35%); /* Background color on hover */
+}
+
+button.watch:active {
+  background-color: #0fcfd5; /* Background color when button is clicked */
+}
+
+button.addtolist {
+  background-color: #167aa7; /* Initial background color */
+}
+
+button.addtolist:hover {
+  background-color: hsl(199, 77%, 27%); /* Background color on hover */
+}
+
+button.addtolist:active {
+  background-color: #167aa7; /* Background color when button is clicked */
+}
+
+.status-dropdown {
+  font-family: "Rubik", "Gabarito";
+  display: none;
+  background-color: #167aa7; /* Initial background color */
+  font-size: 1em;
+}
+
+button.remove {
+  position: absolute;
+  right: 0px;
+  height: 100%;
+  width: auto;
+  aspect-ratio: 1/1;
+  background-color: red;
+}
+
+button.remove:hover {
+  transform: scale(1.15);
+}
+
+button.remove:active {
+  transform: scale(0.75);
+}
+
+span.recommendation-card-title {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.body3-recommendation-card-info li {
+  cursor: pointer;
+}

@@ -1,0 +1,235 @@
+*
+{
+    box-sizing: border-box;
+    font-family: 'Gabarito';
+    margin: 0;
+    padding: 0;
+  }
+  
+body
+{
+    background-color: #333333;
+    padding: 0px;
+}
+
+div#body
+{
+    padding: 20px;
+    height: 100vh;
+}
+
+div#main {
+    display: grid;
+    grid-template-columns: 0.5fr 5.5fr;
+    height: max-content;
+}
+
+div#left,div#mid
+{
+    height: 100%;
+    margin: 10px;
+}
+
+div#left
+{
+    background-color: hsl(0, 0%, 10%)  ;
+    height: max-content;
+    border-radius: 5px ;
+}
+
+div#player
+{
+    width: auto;
+    height: auto;
+    padding: 0px;
+    background-color: hsl(0, 0%, 10%);
+
+}
+
+div#controls
+{
+    height: 50px;
+    position: relative;
+}
+
+div#controls button
+{
+    display: flex;
+    position: absolute;
+    font-size: 1.25em;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 10px 0px 10px;
+}
+
+div#controls button ion-icon
+{
+    font-size: 1.25em;
+}
+
+button#prev
+{
+    left: 0px;
+}
+
+button#next
+{
+    right: 0px;
+}
+
+div#mid #player iframe
+{
+    width: 100%;
+    aspect-ratio: 16/9;
+    height: auto;
+    margin: 0px;
+}
+
+div#info
+{
+    background-color: royalblue;
+}
+
+div#episodeButtonBox
+{
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+div.episodeButton
+{
+    background-color: hsl(33, 100%, 98%);
+    width: 100%;
+    aspect-ratio: 4/3;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 2.5px;
+    cursor: pointer;
+    font-size: 2em;
+}
+
+.activeEpisode {
+    background-color: #3955c6!important;
+}
+
+
+div#controls button
+{
+    height: 100%;
+    aspect-ratio: 4/3;
+    width: auto;
+}
+
+div#episodeBoxControls
+{
+    background-color: #6723ef;
+    width: 100%;
+    aspect-ratio:7/1;
+    height: auto;
+    padding: 5px;
+    font-size: 1.5em;
+    border-radius: 5px 5px 0px 0px;
+    display: flex;
+    align-items: center;
+}
+
+div#episodeBoxControls select
+{
+    font-size: 1.25em;
+    /* outline: none; */
+    background: none;
+    border: 2px solid white;
+}
+
+div#episodeBoxControls option
+{
+    font-size: 0.75em;
+}
+
+
+
+div#info-title
+{
+    
+    margin-top: 10px; /* Top margin */
+
+    margin-bottom: 10px; /* Bottom margin */
+
+    font-size: 2.75em; /* Font size */
+
+    text-decoration: underline; /* Underline the heading */
+}
+
+/* Main content area of big info */
+
+div.biginfo-maininfo {
+    padding-left: 10px;
+    padding-right: 10px;
+    height: calc(100% - 55px);
+    overflow: hidden;
+    width: 100%;
+    padding-bottom: 20px;
+}
+
+
+
+/* Styling for the 'biginfo' section heading (h1) */
+div.biginfo-maininfo-header h1.biginfo-maininfo-header-title{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 2.75em; 
+    text-decoration: underline; 
+    cursor: pointer;
+}
+
+
+
+/* Individual info item styling */
+
+div.biginfo-maininfo-generalinfo p.biginfo-maininfo-generalinfo-individualinfo {
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-size: 0.8em;
+    position: relative;
+}
+
+/* Title styling inside general info */
+span.biginfo-maininfo-generalinfo-title {
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+/* Info text inside individual info items */
+span.biginfo-maininfo-generalinfo-desc {
+    text-transform: capitalize;
+}
+
+/* Body of big info with description */
+div.biginfo-body {
+    text-align: justify;
+    margin-top: 10px;
+    font-size: 1em;
+}
+
+div#top {
+    display: flex;
+    align-items: flex-start; 
+    font-size: 1.5em;
+    position: relative;
+}
+
+div#thumbnail img{
+    height: 150px;
+    width: auto;
+    margin-right: 10px;
+}
+
+div#notTop
+{
+    font-size: 1.4em;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="script.css">
+    <script src="https://watch.anistream.ct.ws/functionsAll/functions.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="web icon" href="images/icon.svg" alt="Logo">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="/header/header.css">
+</head>
+<body>
+    <header>
+
+        <img id="logo" src="logo.png">
+
+        <div id="profile">
+
+            <img id="pfp" src="pfp.jpg" onclick="openDashboard()" title="Click to view your profile">
+
+        </div>
+
+        <div id="search">
+            <div id="searchBox">
+                <ion-icon name="search" id="searchIcon" id="search"></ion-icon>
+                <ion-icon name="close-outline" id="clear"></ion-icon>
+                <input id="searchAnime" type="text">
+            </div>
+            <div id="searchResult">
+
+            </div>
+        </div>
+
+
+    </header>
+    
+    <div id="body">
+
+        <div id="body">
+            <div id="main">
+                <div id="left">
+                    <div id="episodeBox">
+                        <div id="episodeBoxControls">
+                            Range: 
+                            <select id="episodeIndexSelector">
+                                
+                            </select>
+                        </div>
+                        <div id="episodeButtonBox">
+    
+                        </div>  
+                    </div>
+                </div>
+                <div id="mid">
+                    <div id="player">
+                        <div id="video">
+                            <iframe frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen autoplay></iframe>
+                             <h1></h1>
+                        </div>
+                        <div id="controls">
+                            <button id="prev" disabled="true"><ion-icon name="play-back"></ion-icon>&nbsp;Prev</button><button id="next">Next&nbsp;<ion-icon name="play-forward"></ion-icon></button>
+                        </div>
+                    </div>
+                    <div id="info">
+    
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+
+</body>
+</html>

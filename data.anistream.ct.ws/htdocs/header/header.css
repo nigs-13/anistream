@@ -1,0 +1,154 @@
+header {
+    height: 100px;
+    width: 100%;
+    background-color: rebeccapurple;
+    margin: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+img#logo {
+    position: absolute;
+    height: 75px;
+    left: 10px;
+    cursor: pointer;
+}
+
+div#profile {
+    border-radius: 50%;
+    border: 1px solid black;
+    position: absolute;
+    right: 10px;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    height: 75px;
+}
+
+/* Profile image */
+img#pfp {
+    object-fit: cover;
+    height: 100%;
+    cursor: pointer;
+}
+
+div#search
+{
+    position: absolute;
+    top: 20px;
+    width: 450px;
+}
+
+div#searchBox
+{
+    position: relative;
+    height: 60px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+div#searchBox ion-icon
+{
+    position: absolute;
+    right: 10px;
+    font-size: 3em;
+    color: white;
+}
+
+div#searchBox input
+{
+    height: 100%;
+    border-radius: 50px;
+    width: 100%;
+    background-color: #333333;
+    color: white;
+    font-size: 2em;
+    padding-left: 20px;
+    padding-right: 60px;
+    outline: white;
+    border: white;
+}
+
+div#searchResult
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    padding: 0px 10px 0px 10px;
+    flex-direction: column;
+    z-index: 1000000;
+}
+.resultCard {
+    display: flex;
+    z-index: 1000000;
+    height: 50px;
+    width: 100%;
+    justify-content: start;
+    align-items: center;
+    background-color: hsl(0, 0%, 10%);
+    padding: 2px;
+    margin: 0px;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: white;
+    cursor: pointer;
+    border: 1px solid white;
+    overflow: hidden;
+}
+
+.resultCard:hover
+{
+    background-color: hsl(0, 0%, 20%);
+}
+
+.resultCard img {
+height: 100%;
+width: auto;
+}
+
+.resultCard p
+{
+    font-size: 1.5em;
+}
+
+header div#buttons
+{
+    position: absolute;
+    right: 100px;
+}
+
+header button {
+    position: relative;
+    height: 80%;
+    min-width: 100px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.752em;
+    background-color: hsl(208, 68%, 41%);
+    color: white;
+    display: flex;
+    align-items: center;  
+    justify-content: center;  
+    gap: 5px; 
+    padding: 10px;
+}
+
+
+button ion-icon
+{
+    font-size: 1.2em;
+}
+
+header button:hover
+{
+    background-color: hsl(208, 68%, 31%);
+}
+
+header button:active
+{
+    background-color: hsl(208, 68%, 41%);
+}
